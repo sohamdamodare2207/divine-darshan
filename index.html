@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Divine Darshan</title>
+
+  <!-- CSS link -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>🙏 Divine Darshan</h1>
+    <p>Know the Hindu Gods & Goddesses</p>
+  </header>
+
+  <main class="container">
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Lord_Ganesha.jpg" alt="Lord Ganesha">
+      <div class="card-content">
+        <h2>Lord Ganesha</h2>
+        <p>Remover of obstacles and god of wisdom.</p>
+        <button onclick="showDetails('Ganesha is worshipped before any new beginning and is known as Vighnaharta.')">
+          Know More
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/Lord_Krishna_Vrindavan.jpg" alt="Lord Krishna">
+      <div class="card-content">
+        <h2>Lord Krishna</h2>
+        <p>The supreme teacher of Bhagavad Gita.</p>
+        <button onclick="showDetails('Krishna represents love, compassion, and the path of Dharma.')">
+          Know More
+        </button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Maa_Durga.jpg" alt="Maa Durga">
+      <div class="card-content">
+        <h2>Maa Durga</h2>
+        <p>Symbol of power and feminine strength.</p>
+        <button onclick="showDetails('Maa Durga symbolizes victory of good over evil.')">
+          Know More
+        </button>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="modal">
+    <div class="modal-content">
+      <p id="modalText"></p>
+      <button class="close-btn" onclick="closeModal()">Close</button>
+    </div>
+  </div>
+
+  <footer>
+    © 2026 Divine Darshan
+  </footer>
+
+  <!-- JS link -->
+  <script src="script.js"></script>
+</body>
+</html>
